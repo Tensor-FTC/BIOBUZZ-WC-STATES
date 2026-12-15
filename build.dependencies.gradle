@@ -17,4 +17,15 @@ dependencies {
 
     implementation 'com.pedropathing:revhub:3.0.2'
     implementation 'com.pedropathing:tuning:1.0.3'
+    implementation 'com.pedropathing.ivy:core:1.1.1'
+    implementation 'com.pedropathing.ivy:pedro:1.1.1'
+
+    implementation('com.github.haifengl:smile-interpolation:1.5.3') {
+        exclude group: 'org.slf4j'
+    }
+
+    implementation "dev.frozenmilk.sinister:Sloth:0.3.2"
+    implementation "com.acmerobotics.slothboard:dashboard:0.3.2+0.6.0"
+
+    implementation 'gay.zharel.fateweaver:ftc:0.5.1'
 }
